@@ -1,0 +1,552 @@
+[
+  {
+    "id": "printer",
+    "title": "Desktop FDM Printer",
+    "manual_title": "Desktop FDM Printer Repair Manual",
+    "pdf": "desktop-fdm-printer-repair-manual.pdf",
+    "source_documents": [
+      {
+        "title": "Original Prusa i3 MK3 Handbook",
+        "file": "prusa-i3-mk3-handbook.pdf",
+        "pages": [
+          16,
+          22,
+          23,
+          24,
+          65,
+          66
+        ]
+      }
+    ],
+    "visual": "open gantry, filament spool, print bed",
+    "sections": [
+      {
+        "page": 1,
+        "section": "Scope and safe handling",
+        "keywords": "FDM printer, spool, build plate",
+        "note": "This classroom reference covers visible feeding and adhesion symptoms on a generic open-frame filament printer. Use the model label to obtain the manufacturer's instructions before replacing parts.",
+        "safety_warnings": "Switch off the printer and allow the bed and nozzle to cool before touching nearby parts."
+      },
+      {
+        "page": 2,
+        "section": "Filament feed stops",
+        "keywords": "tangled spool, crossed filament, filament snarl, jam, spool cannot unwind",
+        "cause": "A crossed loop or trapped end can prevent the spool from unwinding and interrupt filament feed.",
+        "remedy": "Pause the print and unload the filament using the printer instructions. Keep hold of the loose tip, free the crossing, then rewind the loose filament before reloading.",
+        "next_action": "Check that the spool turns freely and the feed path is clear before starting a small test print.",
+        "safety_warnings": "Keep fingers out of drive gears and away from the heated nozzle.",
+        "references": [
+          {
+            "title": "Prusa tangled filament",
+            "url": "https://help.prusa3d.com/article/tangled-filament_421198"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "section": "First-layer adhesion",
+        "keywords": "warping, lifting edge, curled corner, peeling, build plate",
+        "cause": "A dirty build surface, an uneven first-layer gap or a draft can contribute to lifting corners.",
+        "remedy": "Clean the cool build plate by the approved method and check first-layer calibration.",
+        "next_action": "Run a small first-layer test and confirm the edges stay flat.",
+        "safety_warnings": "Allow the bed to cool before removing the print or cleaning the plate.",
+        "references": [
+          {
+            "title": "Prusa first-layer issues",
+            "url": "https://help.prusa3d.com/article/first-layer-issues_1804"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "section": "Visual evidence and limits",
+        "keywords": "nozzle, feed path, model label",
+        "note": "Photograph the whole machine and the affected area. A close-up of loose filament alone may not establish which device is shown.",
+        "safety_warnings": "Stop and consult the manufacturer if there are damaged wires or scorched components."
+      },
+      {
+        "page": 5,
+        "section": "Return to service",
+        "keywords": "test print, inspection",
+        "note": "After a visual correction, make a small supervised test print. Stop the job if the fault recurs and check the model-specific troubleshooting guide.",
+        "safety_warnings": "Keep hands clear of moving axes during a test print."
+      },
+      {
+        "page": 6,
+        "section": "Clogged nozzle or extruder",
+        "keywords": "no extrusion, clicking, blocked hotend, grinding",
+        "cause": "If the spool unwinds but little or no material comes out, the obstruction may be in the hotend or extruder.",
+        "remedy": "Pause the print and use the clog diagnosis procedure for the exact printer and hotend.",
+        "next_action": "Check that filament feeds freely up to the extruder before choosing an internal cleaning procedure.",
+        "safety_warnings": "Keep hands clear of the heated nozzle and moving drive gears.",
+        "references": [
+          {
+            "title": "Prusa MK3 handbook, sections 12.4-12.6",
+            "url": "https://www.prusa3d.com/downloads/manual/prusa3d_manual_mk3_en_3_04.pdf#page=65"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "section": "Layer shifting",
+        "keywords": "offset layers, stepped print, carriage collision, X axis, Y axis",
+        "cause": "A sudden sideways offset can occur when an axis skips motion because of belt slack, a loose pulley, or an obstruction.",
+        "remedy": "Stop the print. Once the printer is cool and off, inspect the affected axis for obstructions and follow the model instructions for checking its belt and pulley.",
+        "next_action": "Note whether the offset runs left to right or front to back.",
+        "safety_warnings": "Keep hands away from hot surfaces and moving axes.",
+        "references": [
+          {
+            "title": "Prusa: Layer shifting",
+            "url": "https://help.prusa3d.com/article/layer-shifting_2020"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "section": "Stringing between printed features",
+        "keywords": "stringing, thin threads, hairs, oozing, travel, retraction",
+        "cause": "Molten filament can ooze from the nozzle during travel moves if the temperature or retraction setting is unsuitable.",
+        "remedy": "Start with the slicer profile for the exact printer and material. Compare a small test print with one profile change at a time.",
+        "next_action": "Record the material, nozzle temperature, and where the strings appear.",
+        "safety_warnings": "Keep clear of the hot nozzle and let the bed cool before removing the test print.",
+        "references": [
+          {
+            "title": "Prusa: Stringing and oozing",
+            "url": "https://help.prusa3d.com/article/stringing-and-oozing_1805"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "section": "Gaps from under-extrusion",
+        "keywords": "thin layers, porous print, gaps, low flow, partial extrusion",
+        "cause": "Gaps while some filament still extrudes can result from a restricted nozzle, a feeding problem, or mismatched slicer settings.",
+        "remedy": "Check the material and nozzle profile. Inspect the spool path and follow the model-specific nozzle check if flow stays uneven.",
+        "next_action": "Photograph the affected layers and note when the gaps begin.",
+        "safety_warnings": "Keep hands clear of drive gears and hot parts.",
+        "references": [
+          {
+            "title": "Prusa: Under-extrusion",
+            "url": "https://help.prusa3d.com/article/under-extrusion_2007"
+          }
+        ]
+      }
+    ],
+    "clarifying_question": "What is the printer model, and does the problem start while loading filament, on the first layer, or later in the print? Include any displayed error."
+  },
+  {
+    "id": "gpu",
+    "title": "Desktop Graphics Card",
+    "manual_title": "Desktop Graphics Card Repair Manual",
+    "pdf": "desktop-graphics-card-repair-manual.pdf",
+    "source_documents": [
+      {
+        "title": "NVIDIA GeForce GTX 970 User Guide",
+        "file": "nvidia-gtx-970-user-guide.pdf",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      }
+    ],
+    "visual": "PCIe edge connector, flat expansion card, fan shroud and heatsink",
+    "sections": [
+      {
+        "page": 1,
+        "section": "Scope and safe handling",
+        "keywords": "GPU, desktop graphics card, cooling shroud",
+        "note": "This classroom reference covers visible fan and dust faults on a generic desktop expansion card. Obtain the exact model's service procedure for disassembly and replacement parts.",
+        "safety_warnings": "Shut down and disconnect the host PC before handling the card. Use appropriate static precautions."
+      },
+      {
+        "page": 2,
+        "section": "Damaged cooling fan",
+        "keywords": "fan blade missing, broken impeller, chipped blade, cracked rotor",
+        "cause": "A missing blade can unbalance the fan and reduce cooling.",
+        "remedy": "Stop using the card and arrange replacement with a model-compatible fan assembly or professional service.",
+        "next_action": "Read the card's model label and check the manufacturer-approved fan service options.",
+        "safety_warnings": "Do not run the damaged fan or glue a broken blade back in place.",
+        "references": [
+          {
+            "title": "MSI fan troubleshooting (MSI models)",
+            "url": "https://www.msi.com/support/technical_details/VGA_Fan_Noise"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "section": "Dust blocking airflow",
+        "keywords": "dust buildup, dirty grille, clogged heatsink, lint, dusty fins",
+        "cause": "Dust on the fan openings or heatsink fins can limit airflow and increase temperature.",
+        "remedy": "With power disconnected, remove loose external dust using the manufacturer's approved dry cleaning method.",
+        "next_action": "Inspect the vents for remaining blockage and arrange service for deposits that require dismantling.",
+        "safety_warnings": "Avoid liquids and do not spin a fan with a strong air blast.",
+        "references": [
+          {
+            "title": "ASUS cooling troubleshooting (ASUS models)",
+            "url": "https://www.asus.com/ca-en/support/faq/1056058/"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "section": "Inspecting a stopped fan",
+        "keywords": "fan idle, zero rpm, fan curve",
+        "note": "Some cards stop the fan at low temperature. A still photo cannot establish failure in the absence of visible damage.",
+        "safety_warnings": "Keep fingers and tools clear whenever the PC is powered."
+      },
+      {
+        "page": 5,
+        "section": "Model identification",
+        "keywords": "serial, model, label, fan compatibility",
+        "note": "Take a clear photo of the whole card and its model label. Fan dimensions alone may not establish connector or electrical compatibility.",
+        "safety_warnings": "Use only the replacement specified for the exact card model."
+      },
+      {
+        "page": 6,
+        "section": "Fan stopped at idle",
+        "keywords": "zero rpm, idle, stationary, fans not spinning",
+        "inquiry_pattern": "\\b(?:idle|zero[ -]?rpm|0[ -]?rpm|stationary|fan(?:s)? (?:stopped|stops)|(?:not|never) spin(?:ning|s)?|won['’]?t spin|doesn['’]?t spin)\\b",
+        "cause": "Some cards stop their fans under light load. A photo alone cannot establish whether fan-stop mode is active.",
+        "remedy": "Check whether the exact card supports fan stop and review its documented operating conditions.",
+        "next_action": "If the fan remains stopped when it should be cooling, switch off the PC and contact the card maker.",
+        "safety_warnings": "Keep tools clear of running fans and do not test a fan with visible blade damage.",
+        "references": [
+          {
+            "title": "ZOTAC fan-stop guidance (supported models)",
+            "url": "https://www.zotac.com/vn/faq/gpu%E2%80%99s-fans-are-not-spinning"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "section": "No signal after installing the card",
+        "keywords": "monitor no signal, no display, black screen on boot, input, HDMI, DisplayPort",
+        "cause": "An incorrect monitor input, loose display cable, or incomplete card seating or power connection can prevent a signal.",
+        "remedy": "Check the monitor input and confirm the display cable is connected to the card. Follow the exact card installation guide if internal connections need checking.",
+        "next_action": "Record whether a boot logo appears and check with a known-good display cable.",
+        "safety_warnings": "Switch off and unplug the PC before checking internal connections.",
+        "references": [
+          {
+            "title": "ASUS: No display troubleshooting",
+            "url": "https://www.asus.com/support/faq/1016113/"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "section": "Artifacts or instability under load",
+        "keywords": "artifacting, colored blocks, screen corruption, flicker under load, game crashes, unstable overclock",
+        "cause": "Display corruption during load can be associated with a driver issue, unstable clock settings, or high temperature.",
+        "remedy": "Return changed software tuning to defaults and check the manufacturer's driver and cooling guidance for the exact card.",
+        "next_action": "Record whether the problem starts at boot or under load. Note temperature and recent driver changes.",
+        "safety_warnings": "Stop testing if the fan is damaged, the card overheats, or you notice a burning smell.",
+        "references": [
+          {
+            "title": "ASUS: Display abnormalities",
+            "url": "https://www.asus.com/support/faq/1016113/"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "section": "Cable or bracket rubbing a cooling fan",
+        "keywords": "fan scraping, cable hitting fan, bracket touching fan, rattling, obstruction",
+        "cause": "A loose cable or support bracket can rub against the fan blades and make noise.",
+        "remedy": "Power off and unplug the PC. Check for visible obstructions and secure accessible cables clear of the fan.",
+        "next_action": "If a blade is damaged or the noise continues, contact the card manufacturer.",
+        "safety_warnings": "Do not reach into a moving fan or run a fan with a visibly damaged blade.",
+        "references": [
+          {
+            "title": "MSI: Graphics card fan noise",
+            "url": "https://uk.msi.com/support/technical_details/VGA_Fan_Noise"
+          }
+        ]
+      }
+    ],
+    "clarifying_question": "What is the exact card model, and does the problem happen at startup, at idle, or under load? Share any display error or visible damage."
+  },
+  {
+    "id": "blower",
+    "title": "Corded Leaf Blower",
+    "manual_title": "Corded Leaf Blower Repair Manual",
+    "pdf": "corded-leaf-blower-repair-manual.pdf",
+    "source_documents": [
+      {
+        "title": "Worx WG518 Owner's Manual",
+        "file": "worx-wg518-manual.pdf",
+        "pages": [
+          2,
+          3,
+          11
+        ]
+      },
+      {
+        "title": "BLACK+DECKER BV3100 Instruction Manual",
+        "file": "black-decker-bv3100-manual.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      }
+    ],
+    "visual": "handheld garden blower, cord and plug, intake grille, long outlet tube",
+    "sections": [
+      {
+        "page": 1,
+        "section": "Scope and safe handling",
+        "keywords": "corded garden blower, intake grille, outlet tube",
+        "note": "This classroom reference covers external inspection of a generic corded leaf blower. Find the exact manufacturer manual before operating or fitting a replacement part.",
+        "safety_warnings": "Release the switch, unplug from mains and wait for all movement to stop before inspection."
+      },
+      {
+        "page": 2,
+        "section": "Debris at the intake or impeller",
+        "fault_pattern": "\\b(?:debris|leaves|mulch|clog(?:ged)?|block(?:ed|age)?|jam(?:med)?|obstruct(?:ed|ion)?|reduced airflow)\\b",
+        "keywords": "blocked intake grille, leaves, mulch, clogged impeller, debris inside fan housing, reduced air power",
+        "cause": "Leaves covering the intake can restrict airflow. Debris inside the impeller housing can obstruct the fan.",
+        "remedy": "Unplug the blower. Clear loose debris from the outside of the intake grille. Arrange service for debris inside the housing or around an exposed impeller.",
+        "next_action": "Keep an open or obstructed blower out of use until the housing has been inspected and the guards are secure.",
+        "safety_warnings": "Keep hands and tools away from the impeller. Never run the blower with the housing or guard removed.",
+        "references": [
+          {
+            "title": "Worx WG518 clog troubleshooting",
+            "url": "https://support-na.worx.com/en/WG518/My-blower-is-jammed-or-clogged-f055"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "section": "Loose or detached outlet tube",
+        "topic": "external_tube",
+        "keywords": "detached tube, nozzle off, broken latch, outlet attachment",
+        "cause": "The outlet tube can detach if the locking tabs are not engaged or the latch is damaged.",
+        "remedy": "With the cord unplugged, use the model's instructions for refitting an external tube. If the housing is open, use the exact service instructions or arrange qualified service.",
+        "next_action": "Verify that the tube is secure and the housing is fully closed before returning the blower to use.",
+        "safety_warnings": "Do not run the blower until the tube and guards are secured.",
+        "references": [
+          {
+            "title": "BLACK+DECKER BV3100 manual, tube assembly on page 5",
+            "url": "https://pdf.lowes.com/productdocuments/212a3a31-bb77-4086-8270-1e22bd03dc4f/63057488.pdf#page=5"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "section": "Visual identification",
+        "keywords": "plug, housing label, airflow arrow",
+        "note": "Photograph the whole housing, attachment and model label. A loose tube by itself may not establish model compatibility.",
+        "safety_warnings": "A damaged mains cable or plug requires qualified service before use."
+      },
+      {
+        "page": 5,
+        "section": "After external cleaning",
+        "keywords": "restart, airflow test",
+        "note": "Reinstall attachments and verify the grille is clear before a short test in an unobstructed area.",
+        "safety_warnings": "Wear eye protection and keep bystanders clear of the discharge."
+      },
+      {
+        "page": 6,
+        "section": "Blower will not start",
+        "keywords": "no power, motor will not start, extension cord, power supply",
+        "cause": "An unplugged connection or unsuitable power supply can prevent a corded blower from starting.",
+        "remedy": "With the blower unplugged, inspect its external cord and check the model manual for extension-cord requirements.",
+        "next_action": "If the tool still will not start on a suitable supply, contact the manufacturer or a repair service.",
+        "safety_warnings": "Do not use damaged cords, open the housing, or bypass a safety interlock.",
+        "references": [
+          {
+            "title": "Worx WG518 starting troubleshooting",
+            "url": "https://support-na.worx.com/en/WG518/My-tool-will-not-work-8de6"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "section": "Weak suction in vacuum mode",
+        "keywords": "weak suction, full bag, vacuum mode, clogged vacuum tube, collection bag",
+        "cause": "A full collection bag or debris in the vacuum tube can reduce suction.",
+        "remedy": "Switch off and unplug the tool. Wait for the impeller to stop, empty the bag, and check the detachable vacuum tube for a blockage.",
+        "next_action": "Refit the bag and tube as the exact model manual specifies before testing.",
+        "safety_warnings": "Keep hands and tools away from the impeller.",
+        "references": [
+          {
+            "title": "Worx WG518: Troubleshooting",
+            "url": "https://www.worx.com/media/wysiwyg/pdp-pages/manuals/WG518M.pdf#page=11"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "section": "Will not start after switching modes",
+        "keywords": "after switching modes, vacuum attachment, fan cover open, interlock",
+        "cause": "On a model with a safety interlock, an open fan cover or incompletely fitted attachment can prevent the motor from starting.",
+        "remedy": "Unplug the tool and check the cover or vacuum attachment against the exact model manual. Refit it as specified.",
+        "next_action": "Check whether the cover or attachment locks securely. Arrange service for a broken latch.",
+        "safety_warnings": "Never bypass an interlock or operate with a missing guard.",
+        "references": [
+          {
+            "title": "BLACK+DECKER BV3100: Mode assembly",
+            "url": "https://pdf.lowes.com/productdocuments/212a3a31-bb77-4086-8270-1e22bd03dc4f/63057488.pdf#page=5"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "section": "Damaged mains cord or plug",
+        "keywords": "frayed cable, exposed wire, damaged plug, cut cord, cracked insulation",
+        "cause": "Damaged insulation or a broken plug can expose live parts or cause an electrical fault.",
+        "remedy": "Stop using the blower. Have damage to its cord or plug handled by qualified service. Replace a damaged detachable extension lead with one meeting the model instructions.",
+        "next_action": "Tell the service provider whether the damage is on the blower cord or extension lead.",
+        "safety_warnings": "Do not energize a damaged cord or plug. Unplug only if it can be done safely.",
+        "references": [
+          {
+            "title": "BLACK+DECKER BV3100: Electrical safety",
+            "url": "https://pdf.lowes.com/productdocuments/212a3a31-bb77-4086-8270-1e22bd03dc4f/63057488.pdf#page=4"
+          }
+        ]
+      }
+    ],
+    "clarifying_question": "What is the model number, and is the tool in blower or vacuum mode? Does it fail to start, lose airflow, or make an unusual sound?"
+  },
+  {
+    "id": "chair",
+    "title": "Wooden Dining Chair",
+    "manual_title": "Wooden Dining Chair Repair Manual",
+    "pdf": "wooden-dining-chair-repair-manual.pdf",
+    "source_documents": [
+      {
+        "title": "Colorado State University Extension Furniture Repair",
+        "file": "colorado-extension-furniture-repair.pdf",
+        "pages": [
+          30,
+          31,
+          32
+        ]
+      },
+      {
+        "title": "IKEA IVAR Assembly Instructions",
+        "file": "ikea-ivar-chair-assembly.pdf",
+        "pages": [
+          8
+        ]
+      }
+    ],
+    "visual": "wooden seat, four legs, apron joints, chair back",
+    "sections": [
+      {
+        "page": 1,
+        "section": "Scope and safe handling",
+        "keywords": "wood chair, seat, apron, leg joint",
+        "note": "This classroom reference covers external inspection of a generic wooden dining chair. The chair's construction and maker determine whether it is repairable.",
+        "safety_warnings": "Take any chair with a visibly failing load-bearing part out of use."
+      },
+      {
+        "page": 2,
+        "section": "Open leg-to-apron joint",
+        "keywords": "leg gap, loose joint, open seam, chair wobbles, detached apron",
+        "cause": "A gap at the leg-to-apron joint can indicate a loosened connection or damage to the surrounding wood.",
+        "remedy": "Remove the chair from use and have the joint assessed for repair or replacement.",
+        "next_action": "Photograph the open joint from two sides and check visually for split wood around it.",
+        "safety_warnings": "Do not sit on the chair or test the open joint under body weight.",
+        "references": [
+          {
+            "title": "Canadian Woodworking chair joint repair",
+            "url": "https://canadianwoodworking.com/techniques_and_tips/how-to-repair-a-chair/"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "section": "Split wooden seat",
+        "summary": "The wooden seat appears to have split, which can weaken the chair.",
+        "keywords": "seat crack, split across seat, cracked plank",
+        "cause": "A visible split may compromise support even when the chair still stands upright.",
+        "remedy": "Take the chair out of use and have the seat assessed for replacement or a structural repair.",
+        "next_action": "Photograph both faces of the seat and the attachment points for the repairer.",
+        "safety_warnings": "Do not cover the crack and continue using the chair.",
+        "references": [
+          {
+            "title": "Colorado State University Extension furniture repair",
+            "url": "https://co4h.colostate.edu/wp-content/uploads/sites/27/2025/11/Home-Design-Decor-U3.pdf#page=32"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "section": "Separating finish damage from structural damage",
+        "keywords": "surface scratch, finish, grain, structural crack",
+        "note": "A scratch confined to the finish may be cosmetic. If depth or movement is uncertain, have the part inspected before use.",
+        "safety_warnings": "Do not flex a suspect joint or seat to test it."
+      },
+      {
+        "page": 5,
+        "section": "Inspection after repair",
+        "keywords": "return to use, chair repair",
+        "note": "A competent repairer should confirm the chair is sound before it returns to use. Check for new gaps or movement during routine care.",
+        "safety_warnings": "Remove the chair from use if a crack or joint gap reappears."
+      },
+      {
+        "page": 6,
+        "section": "Loose removable seat fastener",
+        "keywords": "seat moves, loose screws, mounting bracket, seat rattles",
+        "cause": "A backed-out fastener can let an otherwise intact screw-mounted seat move on its frame.",
+        "remedy": "Use the chair assembly instructions to check whether an intact seat fastener needs tightening.",
+        "next_action": "Have a stripped hole, cracked seat, or bent bracket inspected before returning the chair to use.",
+        "safety_warnings": "Keep the chair out of use until the seat and frame are secure.",
+        "references": [
+          {
+            "title": "IKEA IVAR guide page 8 (model-specific example)",
+            "url": "https://www.ikea.com/us/en/assembly_instructions/ivar-chair-pine__AA-908032-2-2.pdf#page=8"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "section": "Loose wooden rung or stretcher",
+        "keywords": "loose rung, wobbly crossbar, popped stretcher, dowel, failed glue",
+        "cause": "A rung can move when its glued joint fails or the wood shrinks around its end.",
+        "remedy": "Keep the chair out of use and have the joint checked for a loose fit, failed glue, or a cracked rung.",
+        "next_action": "Show both ends of the rung and identify whether the wood itself is broken.",
+        "safety_warnings": "Do not load a chair with a loose structural rung.",
+        "references": [
+          {
+            "title": "Colorado State University Extension: Loose joints",
+            "url": "https://co4h.colostate.edu/wp-content/uploads/sites/27/2025/11/Home-Design-Decor-U3.pdf#page=30"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "section": "Loose corner brace",
+        "keywords": "wobbly frame, corner brace, corner block, loose bolt, bracket",
+        "cause": "A loose bolt or detached corner block can let the frame move and make the chair wobble.",
+        "remedy": "Identify the brace and fasteners underneath the seat. Tighten intact accessible fittings only as the chair instructions specify. Have split blocks or damaged fittings assessed.",
+        "next_action": "Photograph any gap between the brace, rail, and leg.",
+        "safety_warnings": "Keep the chair out of use until the frame is secure.",
+        "references": [
+          {
+            "title": "Colorado State University Extension: Loose braces",
+            "url": "https://co4h.colostate.edu/wp-content/uploads/sites/27/2025/11/Home-Design-Decor-U3.pdf#page=32"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "section": "Cracked leg or rail",
+        "keywords": "split leg, cracked rail, broken back rail, structural fracture, across grain",
+        "cause": "A crack in a load-bearing leg or rail can let the member separate under load.",
+        "remedy": "Take the chair out of use and have the part assessed for replacement or structural repair.",
+        "next_action": "Photograph the whole part and both ends of the crack to show the grain and joint layout.",
+        "safety_warnings": "Do not sit on the chair or apply body weight to test a structural crack.",
+        "references": [
+          {
+            "title": "Colorado State University Extension: Breaks and cracks",
+            "url": "https://co4h.colostate.edu/wp-content/uploads/sites/27/2025/11/Home-Design-Decor-U3.pdf#page=32"
+          }
+        ]
+      }
+    ],
+    "clarifying_question": "Which part is affected: the seat, a leg, a rung, or a brace? Can you share a photo of the affected part and the underside?"
+  }
+]

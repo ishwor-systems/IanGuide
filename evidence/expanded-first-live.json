@@ -1,0 +1,178 @@
+{
+  "ran_at": "2026-12-12T01:19:30.038Z",
+  "environment": {
+    "os": "win32",
+    "architecture": "x64",
+    "cpu": "AMD Ryzen AI 7 445 w/ Radeon 840M              ",
+    "ram_gib": 15,
+    "node": "v24.22.3"
+  },
+  "passed": 8,
+  "total": 9,
+  "reports": [
+    {
+      "case_id": "spool",
+      "expected_manual": "printer",
+      "expected_page": 2,
+      "pass": true,
+      "elapsed_ms": 37709,
+      "response": {
+        "status": "ok",
+        "answer": "Possible cause: A crossed loop or trapped end can prevent the spool from unwinding and interrupt filament feed. [1]\nRemedy: Pause the print and unload the filament using the printer instructions. Keep hold of the loose tip, free the crossing, then rewind the loose filament before reloading. [1]\nNext action: Check that the spool turns freely and the feed path is clear before starting a small test print. [1]\nSafety warning: Keep fingers out of drive gears and away from the heated nozzle. [1]",
+        "sources": [
+          {
+            "manual_id": "printer",
+            "page": 2,
+            "section": "Filament feed stops",
+            "excerpt": "A crossed loop or trapped end can prevent the spool from unwinding and interrupt filament feed. Pause the print and unload the filament using the printer instructions. Keep hold of the loose tip, free the crossing, then rewind the loose filament before reloading. Check that the spool turns freely and the feed path is clear before starting a small test print. Keep fingers out of drive gears and away from the heated nozzle."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "warp",
+      "expected_manual": "printer",
+      "expected_page": 3,
+      "pass": true,
+      "elapsed_ms": 32191,
+      "response": {
+        "status": "ok",
+        "answer": "Possible cause: A dirty build surface, an uneven first-layer gap or a draft can contribute to lifting corners. [1]\nRemedy: Clean the cool build plate by the approved method and check first-layer calibration. [1]\nNext action: Run a small first-layer test and confirm the edges stay flat. [1]\nSafety warning: Allow the bed to cool before removing the print or cleaning the plate. [1]",
+        "sources": [
+          {
+            "manual_id": "printer",
+            "page": 3,
+            "section": "First-layer adhesion",
+            "excerpt": "A dirty build surface, an uneven first-layer gap or a draft can contribute to lifting corners. Clean the cool build plate by the approved method and check first-layer calibration. Run a small first-layer test and confirm the edges stay flat. Allow the bed to cool before removing the print or cleaning the plate."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "blade",
+      "expected_manual": "gpu",
+      "expected_page": 2,
+      "pass": false,
+      "elapsed_ms": 32849,
+      "response": {
+        "status": "ok",
+        "answer": "Possible cause: Some cards stop their fans under light load. A photo alone cannot establish whether fan-stop mode is active. [1]\nRemedy: Check whether the exact card supports fan stop and review its documented operating conditions. [1]\nNext action: If the fan remains stopped when it should be cooling, switch off the PC and contact the card maker. [1]\nSafety warning: Keep tools clear of running fans and do not test a fan with visible blade damage. [1]",
+        "sources": [
+          {
+            "manual_id": "gpu",
+            "page": 6,
+            "section": "Fan stopped at idle",
+            "excerpt": "Some cards stop their fans under light load. A photo alone cannot establish whether fan-stop mode is active. Check whether the exact card supports fan stop and review its documented operating conditions. If the fan remains stopped when it should be cooling, switch off the PC and contact the card maker. Keep tools clear of running fans and do not test a fan with visible blade damage."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "dust",
+      "expected_manual": "gpu",
+      "expected_page": 3,
+      "pass": true,
+      "elapsed_ms": 5136,
+      "response": {
+        "status": "ok",
+        "answer": "Possible cause: Dust on the fan openings or heatsink fins can limit airflow and increase temperature. [1]\nRemedy: With power disconnected, remove loose external dust using the manufacturer's approved dry cleaning method. [1]\nNext action: Inspect the vents for remaining blockage and arrange service for deposits that require dismantling. [1]\nSafety warning: Avoid liquids and do not spin a fan with a strong air blast. [1]",
+        "sources": [
+          {
+            "manual_id": "gpu",
+            "page": 3,
+            "section": "Dust blocking airflow",
+            "excerpt": "Dust on the fan openings or heatsink fins can limit airflow and increase temperature. With power disconnected, remove loose external dust using the manufacturer's approved dry cleaning method. Inspect the vents for remaining blockage and arrange service for deposits that require dismantling. Avoid liquids and do not spin a fan with a strong air blast."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "intake",
+      "expected_manual": "blower",
+      "expected_page": 2,
+      "pass": true,
+      "elapsed_ms": 38328,
+      "response": {
+        "status": "ok",
+        "answer": "Possible cause: Leaves covering the intake can restrict airflow. Debris inside the impeller housing can obstruct the fan. [1]\nRemedy: Unplug the blower. Clear loose debris from the outside of the intake grille. Arrange service for debris inside the housing or around an exposed impeller. [1]\nNext action: Keep an open or obstructed blower out of use until the housing has been inspected and the guards are secure. [1]\nSafety warning: Keep hands and tools away from the impeller. Never run the blower with the housing or guard removed. [1]",
+        "sources": [
+          {
+            "manual_id": "blower",
+            "page": 2,
+            "section": "Debris at the intake or impeller",
+            "excerpt": "Leaves covering the intake can restrict airflow. Debris inside the impeller housing can obstruct the fan. Unplug the blower. Clear loose debris from the outside of the intake grille. Arrange service for debris inside the housing or around an exposed impeller. Keep an open or obstructed blower out of use until the housing has been inspected and the guards are secure. Keep hands and tools away from the impeller. Never run the blower with the housing or guard removed."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "tube",
+      "expected_manual": "blower",
+      "expected_page": 3,
+      "pass": true,
+      "elapsed_ms": 41173,
+      "response": {
+        "status": "ok",
+        "answer": "Possible cause: The outlet tube can detach if the locking tabs are not engaged or the latch is damaged. [1]\nRemedy: With the cord unplugged, use the model's instructions for refitting an external tube. If the housing is open, use the exact service instructions or arrange qualified service. [1]\nNext action: Verify that the tube is secure and the housing is fully closed before returning the blower to use. [1]\nSafety warning: Do not run the blower until the tube and guards are secured. [1]",
+        "sources": [
+          {
+            "manual_id": "blower",
+            "page": 3,
+            "section": "Loose or detached outlet tube",
+            "excerpt": "The outlet tube can detach if the locking tabs are not engaged or the latch is damaged. With the cord unplugged, use the model's instructions for refitting an external tube. If the housing is open, use the exact service instructions or arrange qualified service. Verify that the tube is secure and the housing is fully closed before returning the blower to use. Do not run the blower until the tube and guards are secured."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "joint",
+      "expected_manual": "chair",
+      "expected_page": 2,
+      "pass": true,
+      "elapsed_ms": 38545,
+      "response": {
+        "status": "ok",
+        "answer": "Possible cause: A gap at the leg-to-apron joint can indicate a loosened connection or damage to the surrounding wood. [1]\nRemedy: Remove the chair from use and have the joint assessed for repair or replacement. [1]\nNext action: Photograph the open joint from two sides and check visually for split wood around it. [1]\nSafety warning: Do not sit on the chair or test the open joint under body weight. [1]",
+        "sources": [
+          {
+            "manual_id": "chair",
+            "page": 2,
+            "section": "Open leg-to-apron joint",
+            "excerpt": "A gap at the leg-to-apron joint can indicate a loosened connection or damage to the surrounding wood. Remove the chair from use and have the joint assessed for repair or replacement. Photograph the open joint from two sides and check visually for split wood around it. Do not sit on the chair or test the open joint under body weight."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "split",
+      "expected_manual": "chair",
+      "expected_page": 3,
+      "pass": true,
+      "elapsed_ms": 36779,
+      "response": {
+        "status": "ok",
+        "answer": "Possible cause: A visible split may compromise support even when the chair still stands upright. [1]\nRemedy: Take the chair out of use and have the seat assessed for replacement or a structural repair. [1]\nNext action: Photograph both faces of the seat and the attachment points for the repairer. [1]\nSafety warning: Do not cover the crack and continue using the chair. [1]",
+        "sources": [
+          {
+            "manual_id": "chair",
+            "page": 3,
+            "section": "Split wooden seat",
+            "excerpt": "A visible split may compromise support even when the chair still stands upright. Take the chair out of use and have the seat assessed for replacement or a structural repair. Photograph both faces of the seat and the attachment points for the repairer. Do not cover the crack and continue using the chair."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "unknown",
+      "expected_manual": null,
+      "expected_page": null,
+      "pass": true,
+      "elapsed_ms": 29892,
+      "response": {
+        "status": "needs_clarification",
+        "answer": "I could not confidently match the photo to a manual. Can you show the whole device and its model label?",
+        "sources": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+[
+  {
+    "id": "spool",
+    "expected_manual": "printer",
+    "expected_page": 2,
+    "result": {
+      "status": "needs_clarification",
+      "answer": {
+        "question": "I could not confidently match the photo to a manual. Can you show the whole device and its model label?"
+      },
+      "sources": [],
+      "diagnostics": {
+        "models": {
+          "vision": "qwen2.5vl:3b",
+          "writer": "qwen2.5vl:3b",
+          "embedding": "nomic-embed-text"
+        },
+        "stages": [
+          "Photo inspected"
+        ],
+        "retrieval_attempts": [],
+        "vision": {
+          "manual_id": "",
+          "confidence": "",
+          "device": "",
+          "component": "",
+          "symptom": ""
+        },
+        "manual_id": null
+      }
+    }
+  },
+  {
+    "id": "tube",
+    "expected_manual": "blower",
+    "expected_page": 3,
+    "result": {
+      "status": "needs_clarification",
+      "answer": {
+        "question": "I could not confidently match the photo to a manual. Can you show the whole device and its model label?"
+      },
+      "sources": [],
+      "diagnostics": {
+        "models": {
+          "vision": "qwen2.5vl:3b",
+          "writer": "qwen2.5vl:3b",
+          "embedding": "nomic-embed-text"
+        },
+        "stages": [
+          "Photo inspected"
+        ],
+        "retrieval_attempts": [],
+        "vision": {
+          "manual_id": "",
+          "confidence": "",
+          "device": "",
+          "component": "",
+          "symptom": ""
+        },
+        "manual_id": null
+      }
+    }
+  },
+  {
+    "id": "joint",
+    "expected_manual": "chair",
+    "expected_page": 2,
+    "result": {
+      "status": "ok",
+      "answer": {
+        "cause": "A gap at the leg-to-apron joint can indicate a loosened connection or damage to the surrounding wood. [1]",
+        "remedy": "Remove the chair from use and have the joint assessed for repair or replacement. [1]",
+        "next_action": "Photograph the open joint from two sides and check visually for split wood around it. [1]",
+        "safety_warnings": "Do not sit on the chair or test the open joint under body weight. [1]"
+      },
+      "sources": [
+        {
+          "manual_id": "chair",
+          "page": 2,
+          "section": "Open leg-to-apron joint",
+          "excerpt": "A gap at the leg-to-apron joint can indicate a loosened connection or damage to the surrounding wood. Remove the chair from use and have the joint assessed for repair or replacement. Photograph the open joint from two sides and check visually for split wood around it. Do not sit on the chair or test the open joint under body weight."
+        }
+      ],
+      "diagnostics": {
+        "models": {
+          "vision": "qwen2.5vl:3b",
+          "writer": "qwen2.5vl:3b",
+          "embedding": "nomic-embed-text"
+        },
+        "stages": [
+          "Photo inspected",
+          "Manual selected: Wooden Dining Chair",
+          "Evidence accepted"
+        ],
+        "retrieval_attempts": [
+          {
+            "query": "chair | leg joint | moves | This leg joint moves. Is it safe to use?",
+            "matches": [
+              {
+                "manual_id": "chair",
+                "page": 1,
+                "section": "Scope and safe handling",
+                "score": 0.749
+              },
+              {
+                "manual_id": "chair",
+                "page": 2,
+                "section": "Open leg-to-apron joint",
+                "score": 0.748
+              },
+              {
+                "manual_id": "chair",
+                "page": 5,
+                "section": "Inspection after repair",
+                "score": 0.687
+              },
+              {
+                "manual_id": "chair",
+                "page": 3,
+                "section": "Split wooden seat",
+                "score": 0.677
+              },
+              {
+                "manual_id": "chair",
+                "page": 4,
+                "section": "Separating finish damage from structural damage",
+                "score": 0.637
+              }
+            ]
+          }
+        ],
+        "vision": {
+          "manual_id": "chair",
+          "confidence": "high",
+          "device": "chair",
+          "component": "leg joint",
+          "symptom": "moves"
+        },
+        "manual_id": "chair",
+        "manual_title": "Wooden Dining Chair"
+      }
+    }
+  },
+  {
+    "id": "split",
+    "expected_manual": "chair",
+    "expected_page": 3,
+    "result": {
+      "status": "ok",
+      "answer": {
+        "cause": "A visible split may compromise support even when the chair still stands upright. [1]",
+        "remedy": "Take the chair out of use and have the seat assessed for replacement or a structural repair. [1]",
+        "next_action": "Photograph both faces of the seat and the attachment points for the repairer. [1]",
+        "safety_warnings": "Do not cover the crack and continue using the chair. [1]"
+      },
+      "sources": [
+        {
+          "manual_id": "chair",
+          "page": 3,
+          "section": "Split wooden seat",
+          "excerpt": "A visible split may compromise support even when the chair still stands upright. Take the chair out of use and have the seat assessed for replacement or a structural repair. Photograph both faces of the seat and the attachment points for the repairer. Do not cover the crack and continue using the chair."
+        }
+      ],
+      "diagnostics": {
+        "models": {
+          "vision": "qwen2.5vl:3b",
+          "writer": "qwen2.5vl:3b",
+          "embedding": "nomic-embed-text"
+        },
+        "stages": [
+          "Photo inspected",
+          "Manual selected: Wooden Dining Chair",
+          "Evidence accepted"
+        ],
+        "retrieval_attempts": [
+          {
+            "query": "wooden dining chair | seat | split | There’s a split across the seat. Can it be repaired?",
+            "matches": [
+              {
+                "manual_id": "chair",
+                "page": 3,
+                "section": "Split wooden seat",
+                "score": 0.87
+              },
+              {
+                "manual_id": "chair",
+                "page": 1,
+                "section": "Scope and safe handling",
+                "score": 0.739
+              },
+              {
+                "manual_id": "chair",
+                "page": 2,
+                "section": "Open leg-to-apron joint",
+                "score": 0.726
+              },
+              {
+                "manual_id": "chair",
+                "page": 5,
+                "section": "Inspection after repair",
+                "score": 0.717
+              },
+              {
+                "manual_id": "chair",
+                "page": 4,
+                "section": "Separating finish damage from structural damage",
+                "score": 0.686
+              }
+            ]
+          }
+        ],
+        "vision": {
+          "manual_id": "chair",
+          "confidence": "high",
+          "device": "wooden dining chair",
+          "component": "seat",
+          "symptom": "split"
+        },
+        "manual_id": "chair",
+        "manual_title": "Wooden Dining Chair"
+      }
+    }
+  }
+]

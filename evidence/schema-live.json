@@ -1,0 +1,40 @@
+[
+  {
+    "case_id": "warp",
+    "response": {
+      "status": "ok",
+      "answer": "Possible cause: A dirty build surface, an uneven first-layer gap or a draft can contribute to lifting corners. [1]\nRemedy: Clean the cool build plate by the approved method and check first-layer calibration. [1]\nNext action: Run a small first-layer test and confirm the edges stay flat. [1]\nSafety warning: Allow the bed to cool before removing the print or cleaning the plate. [1]",
+      "sources": [
+        {
+          "manual_id": "printer",
+          "page": 3,
+          "section": "First-layer adhesion",
+          "excerpt": "A dirty build surface, an uneven first-layer gap or a draft can contribute to lifting corners. Clean the cool build plate by the approved method and check first-layer calibration. Run a small first-layer test and confirm the edges stay flat. Allow the bed to cool before removing the print or cleaning the plate."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "unknown",
+    "response": {
+      "status": "needs_clarification",
+      "answer": "I could not confidently match the photo to a manual. Can you show the whole device and its model label?",
+      "sources": []
+    }
+  },
+  {
+    "case_id": "warp-webp",
+    "response": {
+      "status": "ok",
+      "answer": "Possible cause: A dirty build surface, an uneven first-layer gap or a draft can contribute to lifting corners. [1]\nRemedy: Clean the cool build plate by the approved method and check first-layer calibration. [1]\nNext action: Run a small first-layer test and confirm the edges stay flat. [1]\nSafety warning: Allow the bed to cool before removing the print or cleaning the plate. [1]",
+      "sources": [
+        {
+          "manual_id": "printer",
+          "page": 3,
+          "section": "First-layer adhesion",
+          "excerpt": "A dirty build surface, an uneven first-layer gap or a draft can contribute to lifting corners. Clean the cool build plate by the approved method and check first-layer calibration. Run a small first-layer test and confirm the edges stay flat. Allow the bed to cool before removing the print or cleaning the plate."
+        }
+      ]
+    }
+  }
+]

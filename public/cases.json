@@ -1,0 +1,74 @@
+[
+  {
+    "id": "spool",
+    "title": "3D printer — Tangled filament",
+    "inquiry": "The spool snags when feeding. What should I check?",
+    "manual": "printer",
+    "page": 2,
+    "photo": "/photos/printer-filament-snarl.jpg"
+  },
+  {
+    "id": "warp",
+    "title": "3D printer — Print peeling off the bed",
+    "inquiry": "Why does this keep peeling up?",
+    "manual": "printer",
+    "page": 3,
+    "photo": "/photos/printer-lifted-print-corner.jpg"
+  },
+  {
+    "id": "blade",
+    "title": "Graphics card — Broken fan blade",
+    "inquiry": "A fan blade broke. Can I still use it?",
+    "manual": "gpu",
+    "page": 2,
+    "photo": "/photos/gpu-missing-fan-blade.jpg"
+  },
+  {
+    "id": "dust",
+    "title": "Graphics card — Dust buildup",
+    "inquiry": "How should I clean this?",
+    "manual": "gpu",
+    "page": 3,
+    "photo": "/photos/gpu-dust-buildup.jpg"
+  },
+  {
+    "id": "intake",
+    "title": "Corded leaf blower — Debris around the fan",
+    "inquiry": "What should I do about the debris here?",
+    "manual": "blower",
+    "page": 2,
+    "photo": "/photos/blower-impeller-debris.jpg"
+  },
+  {
+    "id": "tube",
+    "title": "Corded leaf blower — Detached blower tube",
+    "inquiry": "How can I safely refit this long tube?",
+    "manual": "blower",
+    "page": 3,
+    "photo": "/photos/blower-detached-tube.jpg"
+  },
+  {
+    "id": "joint",
+    "title": "Wooden dining chair — Loose leg",
+    "inquiry": "This leg joint moves. Is it safe to use?",
+    "manual": "chair",
+    "page": 2,
+    "photo": "/photos/chair-open-leg-joint.jpg"
+  },
+  {
+    "id": "split",
+    "title": "Wooden dining chair — Split seat",
+    "inquiry": "There’s a split across the seat. Can it be repaired?",
+    "manual": "chair",
+    "page": 3,
+    "photo": "/photos/chair-split-seat.jpg"
+  },
+  {
+    "id": "unknown",
+    "title": "Rubber duck",
+    "inquiry": "Can this be repaired? ",
+    "manual": null,
+    "page": null,
+    "photo": "/photos/unknown-rubber-duck.jpg"
+  }
+]

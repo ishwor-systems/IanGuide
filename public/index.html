@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <title>IanGuide — Repair assistant</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar"><div class="wrap mast"><a href="/" class="brand"><span class="mark" aria-hidden="true">I</span> IanGuide</a><span class="local"><span></span> Local workspace</span></div></header>
+  <main class="wrap">
+    <div class="intro"><h1>Repair assistant</h1><p>Show the fault and ask a short question. IanGuide looks for an answer in the matching device manual.</p></div>
+    <div class="workspace">
+      <section class="panel input" aria-labelledby="input-title">
+        <h2 id="input-title">Device and symptoms</h2>
+        <form id="assist">
+          <label for="cases" class="field-label">Example photos</label>
+          <select id="cases" class="case-select" disabled>
+            <option value="" selected disabled>Choose an example photo</option>
+          </select>
+          <p id="photo-label" class="field-label">Device photo</p>
+          <div class="upload" id="photo-area" role="group" aria-labelledby="photo-label">
+            <img id="preview" alt="Selected device photo" hidden>
+            <div class="upload-actions">
+              <button id="choose-photo" class="choose-photo" type="button" aria-describedby="photo-hint">Choose photo</button>
+              <small id="photo-hint">Or drop a JPEG, PNG, or WebP here.</small>
+            </div>
+          </div>
+          <input id="photo" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+          <label for="inquiry" class="field-label">What do you need help with?</label>
+          <textarea id="inquiry" maxlength="600" rows="3" placeholder="Type your own question about the issue" required></textarea>
+          <button id="use-example" class="choose-photo" type="button" hidden>Use sample question</button>
+          <button class="primary" id="submit">Check repair guidance <span aria-hidden="true">→</span></button>
+        </form>
+      </section>
+      <section class="panel output" aria-labelledby="result-title">
+        <div class="result-head"><h2 id="result-title">Repair guidance</h2><span class="status" id="status">Awaiting input</span></div>
+        <div id="result" aria-live="polite"><div class="empty"><span aria-hidden="true">＋</span><p>Add a photo and question to see guidance and its source.</p></div></div>
+        <details id="diagnostics" hidden><summary>Pipeline diagnostics</summary><div id="trace"></div></details>
+      </section>
+    </div>
+    <footer><p>Classroom reference manuals cover generic devices. Check the manufacturer's instructions for your exact model.</p></footer>
+  </main>
+</body></html>
+

@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run IanGuide",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "${workspaceFolder}/.runtime/node.exe",
+      "cwd": "${workspaceFolder}",
+      "program": "${workspaceFolder}/start-local.mjs",
+      "console": "internalConsole",
+      "env": { "PORT": "4174" }
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "ran_at": "2026-11-28T03:09:31.250Z",
+  "environment": {
+    "os": "win32",
+    "architecture": "x64",
+    "cpu": "AMD Ryzen AI 7 445 w/ Radeon 840M              ",
+    "ram_gib": 15,
+    "node": "v24.22.3"
+  },
+  "passed": 5,
+  "total": 9,
+  "reports": [
+    {
+      "case_id": "spool",
+      "expected_manual": "printer",
+      "expected_page": 2,
+      "pass": false,
+      "elapsed_ms": 44046,
+      "response": {
+        "status": "needs_clarification",
+        "answer": {
+          "question": "I could not confidently match the photo to a manual. Can you show the whole device and its model label?"
+        },
+        "sources": [],
+        "diagnostics": {
+          "models": {
+            "vision": "qwen2.5vl:3b",
+            "writer": "qwen2.5vl:3b",
+            "embedding": "nomic-embed-text"
+          },
+          "stages": [
+            "Photo inspected"
+          ],
+          "retrieval_attempts": [],
+          "vision": {
+            "manual_id": "",
+            "confidence": "",
+            "device": "",
+            "component": "",
+            "symptom": ""
+          },
+          "manual_id": null
+        }
+      }
+    },
+    {
+      "case_id": "warp",
+      "expected_manual": "printer",
+      "expected_page": 3,
+      "pass": true,
+      "elapsed_ms": 36540,
+      "response": {
+        "status": "ok",
+        "answer": {
+          "cause": "A dirty build surface, an uneven first-layer gap or a draft can contribute to lifting corners. [1]",
+          "remedy": "Clean the cool build plate by the approved method and check first-layer calibration. [1]",
+          "next_action": "Run a small first-layer test and confirm the edges stay flat. [1]",
+          "safety_warnings": "Allow the bed to cool before removing the print or cleaning the plate. [1]"
+        },
+        "sources": [
+          {
+            "manual_id": "printer",
+            "page": 3,
+            "section": "First-layer adhesion",
+            "excerpt": "A dirty build surface, an uneven first-layer gap or a draft can contribute to lifting corners. Clean the cool build plate by the approved method and check first-layer calibration. Run a small first-layer test and confirm the edges stay flat. Allow the bed to cool before removing the print or cleaning the plate."
+          }
+        ],
+        "diagnostics": {
+          "models": {
+            "vision": "qwen2.5vl:3b",
+            "writer": "qwen2.5vl:3b",
+            "embedding": "nomic-embed-text"
+          },
+          "stages": [
+            "Photo inspected",
+            "Manual selected: Desktop FDM Printer",
+            "Evidence accepted"
+          ],
+          "retrieval_attempts": [
+            {
+              "query": "print bed | peeling | peeling up | Why does this keep peeling up?",
+              "matches": [
+                {
+                  "manual_id": "printer",
+                  "page": 3,
+                  "section": "First-layer adhesion",
+                  "score": 0.703
+                },
+                {
+                  "manual_id": "printer",
+                  "page": 1,
+                  "section": "Scope and safe handling",
+                  "score": 0.637
+                },
+                {
+                  "manual_id": "printer",
+                  "page": 4,
+                  "section": "Visual evidence and limits",
+                  "score": 0.588
+                },
+                {
+                  "manual_id": "printer",
+                  "page": 5,
+                  "section": "Return to service",
+                  "score": 0.584
+                },
+                {
+                  "manual_id": "printer",
+                  "page": 2,
+                  "section": "Filament feed stops",
+                  "score": 0.561
+                }
+              ]
+            }
+          ],
+          "vision": {
+            "manual_id": "printer",
+            "confidence": "high",
+            "device": "print bed",
+            "component": "peeling",
+            "symptom": "peeling up"
+          },
+          "manual_id": "printer",
+          "manual_title": "Desktop FDM Printer"
+        }
+      }
+    },
+    {
+      "case_id": "blade",
+      "expected_manual": "gpu",
+      "expected_page": 2,
+      "pass": true,
+      "elapsed_ms": 40366,
+      "response": {
+        "status": "ok",
+        "answer": {
+          "cause": "A missing blade can unbalance the fan and reduce cooling. [1]",
+          "remedy": "Stop using the card and arrange replacement with a model-compatible fan assembly or professional service. [1]",
+          "next_action": "Read the card's model label and check the manufacturer-approved fan service options. [1]",
+          "safety_warnings": "Do not run the damaged fan or glue a broken blade back in place. [1]"
+        },
+        "sources": [
+          {
+            "manual_id": "gpu",
+            "page": 2,
+            "section": "Damaged cooling fan",
+            "excerpt": "A missing blade can unbalance the fan and reduce cooling. Stop using the card and arrange replacement with a model-compatible fan assembly or professional service. Read the card's model label and check the manufacturer-approved fan service options. Do not run the damaged fan or glue a broken blade back in place."
+          }
+        ],
+        "diagnostics": {
+          "models": {
+            "vision": "qwen2.5vl:3b",
+            "writer": "qwen2.5vl:3b",
+            "embedding": "nomic-embed-text"
+          },
+          "stages": [
+            "Photo inspected",
+            "Manual selected: Desktop Graphics Card",
+            "Evidence accepted"
+          ],
+          "retrieval_attempts": [
+            {
+              "query": "Desktop Graphics Card | PCIe edge connector | flat expansion card, fan shroud and heatsink | Can I still use it like this?",
+              "matches": [
+                {
+                  "manual_id": "gpu",
+                  "page": 1,
+                  "section": "Scope and safe handling",
+                  "score": 0.769
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 5,
+                  "section": "Model identification",
+                  "score": 0.667
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 3,
+                  "section": "Dust blocking airflow",
+                  "score": 0.653
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 4,
+                  "section": "Inspecting a stopped fan",
+                  "score": 0.648
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 2,
+                  "section": "Damaged cooling fan",
+                  "score": 0.603
+                }
+              ]
+            }
+          ],
+          "vision": {
+            "manual_id": "gpu",
+            "confidence": "high",
+            "device": "Desktop Graphics Card",
+            "component": "PCIe edge connector",
+            "symptom": "flat expansion card, fan shroud and heatsink"
+          },
+          "manual_id": "gpu",
+          "manual_title": "Desktop Graphics Card"
+        }
+      }
+    },
+    {
+      "case_id": "dust",
+      "expected_manual": "gpu",
+      "expected_page": 3,
+      "pass": true,
+      "elapsed_ms": 35044,
+      "response": {
+        "status": "ok",
+        "answer": {
+          "cause": "Dust on the fan openings or heatsink fins can limit airflow and increase temperature. [1]",
+          "remedy": "With power disconnected, remove loose external dust using the manufacturer's approved dry cleaning method. [1]",
+          "next_action": "Inspect the vents for remaining blockage and arrange service for deposits that require dismantling. [1]",
+          "safety_warnings": "Avoid liquids and do not spin a fan with a strong air blast. [1]"
+        },
+        "sources": [
+          {
+            "manual_id": "gpu",
+            "page": 3,
+            "section": "Dust blocking airflow",
+            "excerpt": "Dust on the fan openings or heatsink fins can limit airflow and increase temperature. With power disconnected, remove loose external dust using the manufacturer's approved dry cleaning method. Inspect the vents for remaining blockage and arrange service for deposits that require dismantling. Avoid liquids and do not spin a fan with a strong air blast."
+          }
+        ],
+        "diagnostics": {
+          "models": {
+            "vision": "qwen2.5vl:3b",
+            "writer": "qwen2.5vl:3b",
+            "embedding": "nomic-embed-text"
+          },
+          "stages": [
+            "Photo inspected",
+            "Manual selected: Desktop Graphics Card",
+            "Evidence accepted"
+          ],
+          "retrieval_attempts": [
+            {
+              "query": "graphics card | fan shroud and heatsink | dirt and dust accumulation | How should I clean this?",
+              "matches": [
+                {
+                  "manual_id": "gpu",
+                  "page": 1,
+                  "section": "Scope and safe handling",
+                  "score": 0.767
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 3,
+                  "section": "Dust blocking airflow",
+                  "score": 0.757
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 4,
+                  "section": "Inspecting a stopped fan",
+                  "score": 0.671
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 2,
+                  "section": "Damaged cooling fan",
+                  "score": 0.652
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 5,
+                  "section": "Model identification",
+                  "score": 0.589
+                }
+              ]
+            }
+          ],
+          "vision": {
+            "manual_id": "gpu",
+            "confidence": "high",
+            "device": "graphics card",
+            "component": "fan shroud and heatsink",
+            "symptom": "dirt and dust accumulation"
+          },
+          "manual_id": "gpu",
+          "manual_title": "Desktop Graphics Card"
+        }
+      }
+    },
+    {
+      "case_id": "intake",
+      "expected_manual": "blower",
+      "expected_page": 2,
+      "pass": true,
+      "elapsed_ms": 34679,
+      "response": {
+        "status": "ok",
+        "answer": {
+          "cause": "Leaves covering the intake can restrict airflow. Debris inside the impeller housing can obstruct the fan. [1]",
+          "remedy": "Unplug the blower. Clear loose debris from the outside of the intake grille. Arrange service for debris inside the housing or around an exposed impeller. [1]",
+          "next_action": "Keep an open or obstructed blower out of use until the housing has been inspected and the guards are secure. [1]",
+          "safety_warnings": "Keep hands and tools away from the impeller. Never run the blower with the housing or guard removed. [1]"
+        },
+        "sources": [
+          {
+            "manual_id": "blower",
+            "page": 2,
+            "section": "Debris at the intake or impeller",
+            "excerpt": "Leaves covering the intake can restrict airflow. Debris inside the impeller housing can obstruct the fan. Unplug the blower. Clear loose debris from the outside of the intake grille. Arrange service for debris inside the housing or around an exposed impeller. Keep an open or obstructed blower out of use until the housing has been inspected and the guards are secure. Keep hands and tools away from the impeller. Never run the blower with the housing or guard removed."
+          }
+        ],
+        "diagnostics": {
+          "models": {
+            "vision": "qwen2.5vl:3b",
+            "writer": "qwen2.5vl:3b",
+            "embedding": "nomic-embed-text"
+          },
+          "stages": [
+            "Photo inspected",
+            "Manual selected: Corded Leaf Blower",
+            "Evidence accepted"
+          ],
+          "retrieval_attempts": [
+            {
+              "query": "Corded Leaf Blower | intake grille | debris | What should I do about the debris here?",
+              "matches": [
+                {
+                  "manual_id": "blower",
+                  "page": 2,
+                  "section": "Debris at the intake or impeller",
+                  "score": 0.806
+                },
+                {
+                  "manual_id": "blower",
+                  "page": 1,
+                  "section": "Scope and safe handling",
+                  "score": 0.76
+                },
+                {
+                  "manual_id": "blower",
+                  "page": 5,
+                  "section": "After external cleaning",
+                  "score": 0.632
+                },
+                {
+                  "manual_id": "blower",
+                  "page": 3,
+                  "section": "Loose or detached outlet tube",
+                  "score": 0.627
+                },
+                {
+                  "manual_id": "blower",
+                  "page": 4,
+                  "section": "Visual identification",
+                  "score": 0.543
+                }
+              ]
+            }
+          ],
+          "vision": {
+            "manual_id": "blower",
+            "confidence": "high",
+            "device": "Corded Leaf Blower",
+            "component": "intake grille",
+            "symptom": "debris"
+          },
+          "manual_id": "blower",
+          "manual_title": "Corded Leaf Blower"
+        }
+      }
+    },
+    {
+      "case_id": "tube",
+      "expected_manual": "blower",
+      "expected_page": 3,
+      "pass": false,
+      "elapsed_ms": 35041,
+      "response": {
+        "status": "ok",
+        "answer": {
+          "cause": "A missing blade can unbalance the fan and reduce cooling. [1]",
+          "remedy": "Stop using the card and arrange replacement with a model-compatible fan assembly or professional service. [1]",
+          "next_action": "Read the card's model label and check the manufacturer-approved fan service options. [1]",
+          "safety_warnings": "Do not run the damaged fan or glue a broken blade back in place. [1]"
+        },
+        "sources": [
+          {
+            "manual_id": "gpu",
+            "page": 2,
+            "section": "Damaged cooling fan",
+            "excerpt": "A missing blade can unbalance the fan and reduce cooling. Stop using the card and arrange replacement with a model-compatible fan assembly or professional service. Read the card's model label and check the manufacturer-approved fan service options. Do not run the damaged fan or glue a broken blade back in place."
+          }
+        ],
+        "diagnostics": {
+          "models": {
+            "vision": "qwen2.5vl:3b",
+            "writer": "qwen2.5vl:3b",
+            "embedding": "nomic-embed-text"
+          },
+          "stages": [
+            "Photo inspected",
+            "Manual selected: Desktop Graphics Card",
+            "Evidence accepted"
+          ],
+          "retrieval_attempts": [
+            {
+              "query": "Desktop Graphics Card | PCIe edge connector | flat expansion card, fan shroud and heatsink | How can I safely put this back together?",
+              "matches": [
+                {
+                  "manual_id": "gpu",
+                  "page": 1,
+                  "section": "Scope and safe handling",
+                  "score": 0.798
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 3,
+                  "section": "Dust blocking airflow",
+                  "score": 0.674
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 4,
+                  "section": "Inspecting a stopped fan",
+                  "score": 0.662
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 5,
+                  "section": "Model identification",
+                  "score": 0.647
+                },
+                {
+                  "manual_id": "gpu",
+                  "page": 2,
+                  "section": "Damaged cooling fan",
+                  "score": 0.642
+                }
+              ]
+            }
+          ],
+          "vision": {
+            "manual_id": "gpu",
+            "confidence": "high",
+            "device": "Desktop Graphics Card",
+            "component": "PCIe edge connector",
+            "symptom": "flat expansion card, fan shroud and heatsink"
+          },
+          "manual_id": "gpu",
+          "manual_title": "Desktop Graphics Card"
+        }
+      }
+    },
+    {
+      "case_id": "joint",
+      "expected_manual": "chair",
+      "expected_page": 2,
+      "pass": false,
+      "elapsed_ms": 32532,
+      "response": {
+        "status": "needs_clarification",
+        "answer": {
+          "question": "I could not confidently match the photo to a manual. Can you show the whole device and its model label?"
+        },
+        "sources": [],
+        "diagnostics": {
+          "models": {
+            "vision": "qwen2.5vl:3b",
+            "writer": "qwen2.5vl:3b",
+            "embedding": "nomic-embed-text"
+          },
+          "stages": [
+            "Photo inspected"
+          ],
+          "retrieval_attempts": [],
+          "vision": {
+            "manual_id": "",
+            "confidence": "",
+            "device": "",
+            "component": "",
+            "symptom": ""
+          },
+          "manual_id": null
+        }
+      }
+    },
+    {
+      "case_id": "split",
+      "expected_manual": "chair",
+      "expected_page": 3,
+      "pass": false,
+      "elapsed_ms": 33864,
+      "response": {
+        "status": "ok",
+        "answer": {
+          "cause": "A gap at the leg-to-apron joint can indicate a loosened connection or damage to the surrounding wood. [1]",
+          "remedy": "Remove the chair from use and have the joint assessed for repair or replacement. [1]",
+          "next_action": "Photograph the open joint from two sides and check visually for split wood around it. [1]",
+          "safety_warnings": "Do not sit on the chair or test the open joint under body weight. [1]"
+        },
+        "sources": [
+          {
+            "manual_id": "chair",
+            "page": 2,
+            "section": "Open leg-to-apron joint",
+            "excerpt": "A gap at the leg-to-apron joint can indicate a loosened connection or damage to the surrounding wood. Remove the chair from use and have the joint assessed for repair or replacement. Photograph the open joint from two sides and check visually for split wood around it. Do not sit on the chair or test the open joint under body weight."
+          }
+        ],
+        "diagnostics": {
+          "models": {
+            "vision": "qwen2.5vl:3b",
+            "writer": "qwen2.5vl:3b",
+            "embedding": "nomic-embed-text"
+          },
+          "stages": [
+            "Photo inspected",
+            "Manual selected: Wooden Dining Chair",
+            "Evidence accepted"
+          ],
+          "retrieval_attempts": [
+            {
+              "query": "wooden dining chair | apron joints | open gap | Can this be fixed?",
+              "matches": [
+                {
+                  "manual_id": "chair",
+                  "page": 2,
+                  "section": "Open leg-to-apron joint",
+                  "score": 0.851
+                },
+                {
+                  "manual_id": "chair",
+                  "page": 1,
+                  "section": "Scope and safe handling",
+                  "score": 0.727
+                },
+                {
+                  "manual_id": "chair",
+                  "page": 5,
+                  "section": "Inspection after repair",
+                  "score": 0.693
+                },
+                {
+                  "manual_id": "chair",
+                  "page": 3,
+                  "section": "Split wooden seat",
+                  "score": 0.681
+                },
+                {
+                  "manual_id": "chair",
+                  "page": 4,
+                  "section": "Separating finish damage from structural damage",
+                  "score": 0.599
+                }
+              ]
+            }
+          ],
+          "vision": {
+            "manual_id": "chair",
+            "confidence": "high",
+            "device": "wooden dining chair",
+            "component": "apron joints",
+            "symptom": "open gap"
+          },
+          "manual_id": "chair",
+          "manual_title": "Wooden Dining Chair"
+        }
+      }
+    },
+    {
+      "case_id": "unknown",
+      "expected_manual": null,
+      "expected_page": null,
+      "pass": true,
+      "elapsed_ms": 30218,
+      "response": {
+        "status": "needs_clarification",
+        "answer": {
+          "question": "I could not confidently match the photo to a manual. Can you show the whole device and its model label?"
+        },
+        "sources": [],
+        "diagnostics": {
+          "models": {
+            "vision": "qwen2.5vl:3b",
+            "writer": "qwen2.5vl:3b",
+            "embedding": "nomic-embed-text"
+          },
+          "stages": [
+            "Photo inspected"
+          ],
+          "retrieval_attempts": [],
+          "vision": {
+            "manual_id": "",
+            "confidence": "",
+            "device": "",
+            "component": "",
+            "symptom": ""
+          },
+          "manual_id": null
+        }
+      }
+    }
+  ]
+}
